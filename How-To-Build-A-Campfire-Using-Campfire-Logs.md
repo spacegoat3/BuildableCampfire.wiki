@@ -1,6 +1,6 @@
 # Making Campfire Logs
 ## 1 - Get logs
-<p>Get some logs. To make a full campfire you need at least 2 logs. Any type of log will work, other than stems/nether logs.</p>
+<p>Get some <a href="https://minecraft.fandom.com/wiki/Log">logs</a>. To make a full campfire you need at least 2 logs. Any type of log will work, other than stems/nether logs.</p>
 <p><img src="https://i.ibb.co/7VMGJ07/2022-01-25-20-58-54.png" width="300"></p>
 <p>&nbsp;</p>
 
@@ -36,7 +36,7 @@
 <p>&nbsp;</p>
 
 ## 3 - Choose a campfire type.
-<p>Now you can either make a Campfire or Soul Campfire. Choose carefully, so you won't need to build another campfire.</p>
+<p>Now you can either make a <a href="https://minecraft.fandom.com/wiki/Campfire">Campfire</a> or <a href="https://minecraft.fandom.com/wiki/Campfire">Soul Campfire</a>. Choose carefully, so you won't need to build another campfire.</p>
 
 ### Normal Campfire
 <p>1 - To build a Normal Campfire you need a piece of Coal or Charcoal.</p>
