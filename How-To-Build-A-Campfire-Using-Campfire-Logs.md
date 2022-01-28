@@ -22,7 +22,7 @@
 
 # Building A Campfire
 ## 1 - Hold the Campfire Logs
-<p>Get the Campfire Logs to your right or left hand.</p>
+<p>Hold the Campfire Logs in your right or left hand.</p>
 <p><img src="https://i.ibb.co/93G00kG/log-in-hand.png" width="300"></p>
 <p><img src="https://i.ibb.co/Y4S6hHd/log-in-left-hand.png" width="300"></p>
 <p>&nbsp;</p>
@@ -33,11 +33,18 @@
 <p><img src="https://zj8nk0l.media.bublupcdn.com/dhVkypQC9tJirb7kP0Xraw/images/full_007-im-dd428eae-48cd-4aac-8212-e6ae146174aa.jpg"></p>
 <p><img src="https://zj8nk0l.media.bublupcdn.com/c9wHshkaMLHY2frvkcFItw/images/full_007-im-dc6b5db7-4caa-436e-b02b-3858620ea73b.jpg"></p>
 <p><img src="https://zj8nk0l.media.bublupcdn.com/wvFaNS6QumquZX7d_34_4g/images/full_007-im-bf9848b4-dc67-45c0-85a4-08f3251dd7c4.jpg"></p>
+<p>&nbsp;</p>
 
 ## 3 - Choose a campfire type.
 <p>Now you can either make a Campfire or Soul Campfire. Choose carefully, so you won't need to build another campfire.</p>
 
 ### Normal Campfire
+<p>1 - To build a Normal Campfire you need a piece of Coal or Charcoal.</p>
+<p>&nbsp;</p>
+<p>2 - When you find one, hold it in your left or right hand.</p>
+<p><img src="https://i.ibb.co/h2HS5rv/coal-hand.png"></p>
+<p><img src="https://i.ibb.co/ysVHtS7/charcoal-hand.png"></p>
+<p>&nbsp;</p>
 
 ### Soul Campfire
 
