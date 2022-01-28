@@ -39,7 +39,7 @@
 <p>Now you can either make a <a href="https://minecraft.fandom.com/wiki/Campfire">Campfire</a> or <a href="https://minecraft.fandom.com/wiki/Campfire">Soul Campfire</a>. Choose carefully, so you won't need to build another campfire.</p>
 
 ### Normal Campfire
-<p>1 - To build a Normal Campfire you need a piece of <a href="https://minecraft.fandom.com/wiki/Coal">Coal</a> <a href="https://minecraft.fandom.com/wiki/Charcoal">or Charcoal</a>.</p>
+<p>1 - To build a Normal Campfire you need a piece of <a href="https://minecraft.fandom.com/wiki/Coal">Coal</a> or <a href="https://minecraft.fandom.com/wiki/Charcoal">Charcoal</a>.</p>
 <p>2 - If you have one, hold it in your left or right hand.</p>
 <p><img src="https://i.ibb.co/h2HS5rv/coal-hand.png"width="300"></p>
 <p><img src="https://i.ibb.co/ysVHtS7/charcoal-hand.png"width="300"></p>
@@ -50,6 +50,6 @@
 <p>&nbsp;</p>
 
 ### Soul Campfire
-<p>1 - To build a Soul Campfire you need a piece of Soul Sand Block.</p>
+<p>1 - To build a Soul Campfire you need a piece of <a href="https://minecraft.fandom.com/wiki/Soul_Sand">Soul Sand Block</a>.</p>
 <p>2 - If you have one, hold it in your left or right hand.</p>
 
