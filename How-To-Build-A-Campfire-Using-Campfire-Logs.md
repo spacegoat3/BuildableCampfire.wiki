@@ -6,6 +6,8 @@
 
 ### 2 - Make or find a Stonecutter
 <p>Craft a <a href="https://minecraft.fandom.com/wiki/Stonecutter">Stonecutter</a> using the Crafting Table. You can also search for a village with a <a href="https://minecraft.fandom.com/wiki/Trading">Stone Mason</a> in it.
+<p><img src="https://i.ibb.co/Ld7vt9r/stonecutter-recipe.png" width="300"></p>
+<p>&nbsp;</p>
 
 ### 3 - Use the Stonecutter with the logs
 <p>
