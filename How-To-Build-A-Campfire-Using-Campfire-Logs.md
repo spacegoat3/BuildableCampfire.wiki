@@ -43,9 +43,9 @@
 <p>2 - If you have one, hold it in your right or left hand.</p>
 <p><img src="https://i.ibb.co/h2HS5rv/coal-hand.png"width="300"></p>
 <p><img src="https://i.ibb.co/ysVHtS7/charcoal-hand.png"width="300"></p>
-<p>4 - Target a stack of 4 Campfire Logs and right-click.
+<p>3 - Target a stack of 4 Campfire Logs and right-click.
 <p><img src="https://i.ibb.co/JtCBPms/campfire-filled.png"width="300"></p>
-<p>5 - Campfires are unlit when they are build. <em>-can be changed through config-</em></p>
+<p>4 - Campfires, by default, are unlit when you build them. <em>-can be changed through config-</em> So you need to lit them yourself with a Flint and Steel.</p>
 <p><img src="https://i.ibb.co/tsntVn9/campfire-lit.png"width="300"></p>
 <p><strong>And its finished! You built your first hand-made campfire. Congratulations!</strong></p>
 <p>&nbsp;</p>
@@ -54,4 +54,9 @@
 <p>1 - To build a Soul Campfire you need a piece of <a href="https://minecraft.fandom.com/wiki/Soul_Sand">Soul Sand Block</a>.</p>
 <p>2 - If you have one, hold it in your right or left hand.</p>
 <p><img src="https://i.ibb.co/RHdtZ6C/soul-sand-hand.png"width="300"></p>
-
+<p>3 - Target a stack of 4 Campfire Logs and right-click.</p>
+<p><img src="https://i.ibb.co/JtCBPms/campfire-filled.png"width="300"></p>
+<p>4 - Campfires, by default, are unlit when you build them. <em>-can be changed through config-</em> So you need to lit them yourself with a Flint and Steel.</p>
+<p><img src="https://i.ibb.co/tsntVn9/campfire-lit.png"width="300"></p>
+<p><strong>And its finished! You built your first hand-made campfire. Congratulations!</strong></p>
+<p>&nbsp;</p>
