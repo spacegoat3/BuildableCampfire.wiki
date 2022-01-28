@@ -1,6 +1,6 @@
 ### 1 - Get Logs
 <p>Get at least 2 Logs. Any type of log will work, other than stems/nether logs.<p>
-<p><img src="https://i.ibb.co/7VMGJ07/2022-01-25-20-58-54.png" width="220"></p>
+<p><img src="https://i.ibb.co/7VMGJ07/2022-01-25-20-58-54.png" width="300"></p>
 
 ### 2 - Make or find a Stonecutter
 <p>Craft a <a href="https://minecraft.fandom.com/wiki/Stonecutter">Stonecutter</a> using the Crafting Table. You can also search for a village with a <a href="https://minecraft.fandom.com/wiki/Trading">Mason</a> in it.
