@@ -1,5 +1,9 @@
+@settings {
+font size=76
+}
+
 ### 1 - Get Logs
-<p><span style="font-size: 28px;">Get at least 2 Logs. Any type of log will work, other than stems/nether logs.</span><p>
+<p>Get at least 2 Logs. Any type of log will work, other than stems/nether logs.<p>
 <p><img src="https://i.ibb.co/7VMGJ07/2022-01-25-20-58-54.png" width="350"></p>
 
 ### 2 - Make or find a Stonecutter
