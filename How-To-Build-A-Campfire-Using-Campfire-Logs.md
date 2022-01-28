@@ -59,4 +59,4 @@
 <p><img src="https://i.ibb.co/k2LHD20/soul-campfire-lit.png"width="300"></p>
 <p>&nbsp;</p>
 
-<h3><strong>And its finished! You built your first hand-made campfire. Congratulations!</strong></h3>
+## And it's finished! You built your first hand-made campfire. Congratulations!
