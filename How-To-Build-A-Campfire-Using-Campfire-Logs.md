@@ -11,7 +11,7 @@
 
 ### 3 - Use the Stonecutter
 <p>Left click the Stonecutter and place the logs to the left-slot of the Stonecutter. A small icon will appear in the middle-left. Click on it.</p>
-<img src="https://i.ibb.co/WnXS4m5/stonecutter-log-1.png"></p>
+<img src="https://i.ibb.co/WnXS4m5/stonecutter-log-1.png" width="300"></p>
 <p>&nbsp;</p>
 
 ### 4 - Make Campfire Logs
