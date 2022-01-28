@@ -58,7 +58,7 @@
 <p>3 - Target a stack of 4 Campfire Logs and right-click.</p>
 <p><img src="https://i.ibb.co/JtCBPms/campfire-filled.png"width="300"></p>
 <p>4 - Campfires, by default, are unlit when you build them. <em>-can be changed through config-</em> So you need to lit them yourself with a Flint and Steel.</p>
-<p><img src="https://i.ibb.co/tsntVn9/campfire-lit.png"width="300"></p>
+<p><img src="https://i.ibb.co/k2LHD20/soul-campfire-lit.png"width="300"></p>
 <p>&nbsp;</p>
 <p><strong>And its finished! You built your first hand-made campfire. Congratulations!</strong></p>
 <p>&nbsp;</p>
