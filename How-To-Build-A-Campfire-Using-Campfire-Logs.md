@@ -5,9 +5,15 @@
 <p>&nbsp;</p>
 
 ### 2 - Make or find a Stonecutter
-<p>Craft a <a href="https://minecraft.fandom.com/wiki/Stonecutter">Stonecutter</a> using the Crafting Table. You can also search for a village with a <a href="https://minecraft.fandom.com/wiki/Trading">Stone Mason</a> in it.
+<p>Craft a <a href="https://minecraft.fandom.com/wiki/Stonecutter">Stonecutter</a> using the Crafting Table. You can also search for a village with a <a href="https://minecraft.fandom.com/wiki/Trading">Stone Mason</a> in it.</p>
 <p><img src="https://i.ibb.co/Ld7vt9r/stonecutter-recipe.png" width="300"></p>
 <p>&nbsp;</p>
 
-### 3 - Use the Stonecutter with the logs
-<p>
+### 3 - Use the Stonecutter
+<p>Left click the Stonecutter and place the logs to the left-slot of the Stonecutter. A small icon will appear in the middle-left. Click on it.</p>
+<p><img src="https://i.ibb.co/WnXS4m5/stonecutter-log-1.png"></p>
+<p>&nbsp;</p>
+
+### 4 - Make Campfire Logs
+<p>You will get an output on the right-slot of the Stonecutter. Take the item and place it into your inventory.</p>
+<p><img src="https://i.ibb.co/grqXHd5/stonecutter-log-2.png" width="300"><img src="https://i.ibb.co/2qxt02C/stonecutter-log-3.png" width="300"></p>
