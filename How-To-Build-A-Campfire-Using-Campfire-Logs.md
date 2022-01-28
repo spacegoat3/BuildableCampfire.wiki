@@ -29,10 +29,10 @@
 
 ## 2 - Place the Campfire Logs
 <p>Place one Campfire Log above a block. Then place another one to the same block again, then again, repeat until you place 4 Campfire Logs.</p>
-<p><img src="https://zj8nk0l.media.bublupcdn.com/Dy7zDYR85sE9nNEV2z0tvg/images/full_007-im-e5e92a5b-dc4a-480a-a564-e667ae987102.jpg"></p>
-<p><img src="https://zj8nk0l.media.bublupcdn.com/dhVkypQC9tJirb7kP0Xraw/images/full_007-im-dd428eae-48cd-4aac-8212-e6ae146174aa.jpg"></p>
-<p><img src="https://zj8nk0l.media.bublupcdn.com/c9wHshkaMLHY2frvkcFItw/images/full_007-im-dc6b5db7-4caa-436e-b02b-3858620ea73b.jpg"></p>
-<p><img src="https://zj8nk0l.media.bublupcdn.com/wvFaNS6QumquZX7d_34_4g/images/full_007-im-bf9848b4-dc67-45c0-85a4-08f3251dd7c4.jpg"></p>
+<p><img src="https://zj8nk0l.media.bublupcdn.com/Dy7zDYR85sE9nNEV2z0tvg/images/full_007-im-e5e92a5b-dc4a-480a-a564-e667ae987102.jpg" width="300"></p>
+<p><img src="https://zj8nk0l.media.bublupcdn.com/dhVkypQC9tJirb7kP0Xraw/images/full_007-im-dd428eae-48cd-4aac-8212-e6ae146174aa.jpg" width="300"></p>
+<p><img src="https://zj8nk0l.media.bublupcdn.com/c9wHshkaMLHY2frvkcFItw/images/full_007-im-dc6b5db7-4caa-436e-b02b-3858620ea73b.jpg"width="300"></p>
+<p><img src="https://zj8nk0l.media.bublupcdn.com/wvFaNS6QumquZX7d_34_4g/images/full_007-im-bf9848b4-dc67-45c0-85a4-08f3251dd7c4.jpg"width="300"></p>
 <p>&nbsp;</p>
 
 ## 3 - Choose a campfire type.
@@ -40,10 +40,9 @@
 
 ### Normal Campfire
 <p>1 - To build a Normal Campfire you need a piece of Coal or Charcoal.</p>
-<p>&nbsp;</p>
 <p>2 - When you find one, hold it in your left or right hand.</p>
-<p><img src="https://i.ibb.co/h2HS5rv/coal-hand.png"></p>
-<p><img src="https://i.ibb.co/ysVHtS7/charcoal-hand.png"></p>
+<p><img src="https://i.ibb.co/h2HS5rv/coal-hand.png"width="300"></p>
+<p><img src="https://i.ibb.co/ysVHtS7/charcoal-hand.png"width="300"></p>
 <p>&nbsp;</p>
 
 ### Soul Campfire
