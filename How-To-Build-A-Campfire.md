@@ -1,4 +1,4 @@
-
+# Making Campfire Logs
 ### 1 - Get logs
 <p>Get at least 2 Logs. Any type of log will work, other than stems/nether logs.<p>
 <p><img src="https://i.ibb.co/7VMGJ07/2022-01-25-20-58-54.png" width="300"></p>
@@ -18,3 +18,6 @@
 <p>You will get an output on the right-slot of the Stonecutter. Take the item and place it into your inventory. 
 <p><img src="https://i.ibb.co/grqXHd5/stonecutter-log-2.png" width="300"></p>
 <p><img src="https://i.ibb.co/2qxt02C/stonecutter-log-3.png" width="300"></p>
+<p>&nbsp;</p>
+
+### 5 - 
