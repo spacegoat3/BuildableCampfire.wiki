@@ -40,7 +40,7 @@
 
 ### Normal Campfire
 <p>1 - To build a Normal Campfire you need a piece of <a href="https://minecraft.fandom.com/wiki/Coal">Coal</a> or <a href="https://minecraft.fandom.com/wiki/Charcoal">Charcoal</a>.</p>
-<p>2 - If you have one, hold it in your left or right hand.</p>
+<p>2 - If you have one, hold it in your right or left hand.</p>
 <p><img src="https://i.ibb.co/h2HS5rv/coal-hand.png"width="300"></p>
 <p><img src="https://i.ibb.co/ysVHtS7/charcoal-hand.png"width="300"></p>
 <p>4 - Target a stack of 4 Campfire Logs and right-click.
@@ -52,6 +52,6 @@
 
 ### Soul Campfire
 <p>1 - To build a Soul Campfire you need a piece of <a href="https://minecraft.fandom.com/wiki/Soul_Sand">Soul Sand Block</a>.</p>
-<p>2 - If you have one, hold it in your left or right hand.</p>
-<p><img src="https://i.ibb.co/RHdtZ6C/soul-sand-hand.png"></p>
+<p>2 - If you have one, hold it in your right or left hand.</p>
+<p><img src="https://i.ibb.co/RHdtZ6C/soul-sand-hand.png"width="300"></p>
 
