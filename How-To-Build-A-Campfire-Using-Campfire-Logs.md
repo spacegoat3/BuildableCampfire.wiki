@@ -17,4 +17,4 @@
 ### 4 - Make Campfire Logs
 <p>You will get an output on the right-slot of the Stonecutter. Take the item and place it into your inventory. 
 <p><img src="https://i.ibb.co/grqXHd5/stonecutter-log-2.png" width="300"></p>
-<img src="https://i.ibb.co/2qxt02C/stonecutter-log-3.png" width="300">
+<p><img src="https://i.ibb.co/2qxt02C/stonecutter-log-3.png" width="300"></p>
