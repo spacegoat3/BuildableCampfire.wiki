@@ -25,6 +25,7 @@
 <p>Get the Campfire Logs to your right or left hand.</p>
 <p><img src="https://i.ibb.co/93G00kG/log-in-hand.png" width="300"></p>
 <p><img src="https://i.ibb.co/Y4S6hHd/log-in-left-hand.png" width="300"></p>
+<p>&nbsp;</p>
 
 ### 2 - Place the Campfire Logs
 <p>Place one Campfire Log above a block. Then place another one to the same block again, then again, repeat until you place 4 Campfire Logs.</p>
