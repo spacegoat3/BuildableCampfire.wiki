@@ -35,4 +35,9 @@
 <p><img src="https://zj8nk0l.media.bublupcdn.com/wvFaNS6QumquZX7d_34_4g/images/full_007-im-bf9848b4-dc67-45c0-85a4-08f3251dd7c4.jpg"></p>
 
 ## 3 - Choose a campfire type.
-<p>Now you can either make 
+<p>Now you can either make a Campfire or Soul Campfire. Choose carefully, so you won't need to build another campfire.</p>
+
+### Normal Campfire
+
+### Soul Campfire
+
