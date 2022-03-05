@@ -62,4 +62,4 @@
 ## And it's finished! 
 <p>You built your first hand-made campfire. Congratulations! 
 Make an issue post on the <a hreft="https://github.com/spacegoat3/BuildableCampfire">Issue Tracker</a> or contact me if there is something you 
-didn't understand the steps or if something doesn't work properly.</p>
+didn't understand or if something doesn't work properly.</p>
